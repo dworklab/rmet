@@ -1,0 +1,5 @@
+node_modules/
+.vercel
+scripts/page-1.png
+scripts/page-2.png
+.claude/

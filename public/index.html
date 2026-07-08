@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>눈으로 마음 읽기 테스트 (RMET)</title>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div id="app">
+
+  <section id="screen-start" class="screen">
+    <h1 class="title">눈으로 마음 읽기 테스트</h1>
+    <p class="subtitle">Reading the Mind in the Eyes Test (RMET)<br />
+    눈 사진을 보고, 그 사람이 느끼고 있을 감정이나 생각으로 가장 알맞은 단어를 4개 중에서 고르세요.<br />
+    총 36문항이며, 정답을 고르면 바로 정답 여부가 표시됩니다.</p>
+    <div class="card">
+      <button id="start-btn" class="btn">테스트 시작하기</button>
+      <p class="disclaimer">이 테스트는 자기 이해를 돕기 위한 참고용이며, 임상적 진단을 대체하지 않습니다.</p>
+    </div>
+  </section>
+
+  <section id="screen-quiz" class="screen">
+    <div class="progress-row">
+      <span>문항</span>
+      <span id="progress-label">1 / 36</span>
+    </div>
+    <div class="progress-track"><div id="progress-fill" class="progress-fill" style="width:0%"></div></div>
+    <div class="card">
+      <div class="eye-frame">
+        <span id="question-number" class="question-number"></span>
+        <img id="eye-img" src="" alt="눈 사진" />
+      </div>
+      <div id="options-grid" class="options-grid"></div>
+      <div class="footer-actions">
+        <button id="next-btn" class="btn" style="visibility:hidden">다음 문항</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="screen-result" class="screen">
+    <h1 class="title">결과</h1>
+    <div class="card">
+      <div id="result-score" class="result-score">0 / 36</div>
+      <div class="footer-actions">
+        <button id="retry-btn" class="btn secondary">다시 시작하기</button>
+      </div>
+      <h3 id="review-heading" style="margin-top:28px;">틀린 문항</h3>
+      <div id="review-list" class="review-list"></div>
+    </div>
+  </section>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>
